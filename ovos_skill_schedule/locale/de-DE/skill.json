@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pläne",
+  "description": "Stunden- und Dienstpläne per Stimme: die Schulwoche, Schichten, Training. Was hat Emil morgen, wann fängt er an, wann hat er aus.",
+  "examples": [
+    "Was hat Emil morgen?",
+    "Wann fängt Emil am Montag an?",
+    "Wann hat Mama am Samstag frei?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ]
+}

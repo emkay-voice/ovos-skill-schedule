@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Roosters",
+  "description": "Roosters met je stem: de schoolweek, diensten, training. Wat heeft Emil morgen, hoe laat begint hij, wanneer is hij klaar.",
+  "examples": [
+    "Wat heeft Emil morgen?",
+    "Hoe laat begint Emil maandag?",
+    "Wanneer is mama zaterdag vrij?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ]
+}

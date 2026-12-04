@@ -1,0 +1,12 @@
+name: Translations
+on: [push, pull_request]
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      # the same checks OpenVoiceOS runs on translations (ovos-localize):
+      # {slots} kept, (a|b) groups well formed, 10+ sentences per intent
+      - run: pip install ovos-localize && ovos-localize-cli --repo .

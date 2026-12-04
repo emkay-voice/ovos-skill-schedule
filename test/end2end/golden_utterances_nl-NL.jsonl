@@ -1,0 +1,3 @@
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wat heeft emil morgen", "lang": "nl-NL", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "hoe laat begint emil maandag", "lang": "nl-NL", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wanneer is emil vandaag klaar", "lang": "nl-NL", "intent_label": "end_time.intent"}

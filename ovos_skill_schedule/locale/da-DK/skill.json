@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Skemaer",
+  "description": "Skemaer med stemmen: skoleugen, vagter, træning. Hvad har Emil i morgen, hvornår møder han, hvornår har han fri.",
+  "examples": [
+    "Hvad har Emil i morgen?",
+    "Hvornår møder Emil på mandag?",
+    "Hvornår har mor fri på lørdag?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ]
+}

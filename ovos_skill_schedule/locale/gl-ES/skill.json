@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Horarios",
+  "description": "Horarios coa voz: a semana do colexio, as quendas, o adestramento. Que ten Emil mañá, cando comeza, cando remata.",
+  "examples": [
+    "Que ten Emil mañá?",
+    "A que hora comeza Emil o luns?",
+    "Cando remata a nai o sábado?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ]
+}

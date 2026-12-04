@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Horários",
+  "description": "Horários por voz: a semana da escola, os turnos, o treino. O que o Emil tem amanhã, quando começa, quando termina.",
+  "examples": [
+    "O que o Emil tem amanhã?",
+    "A que horas o Emil começa na segunda?",
+    "Quando a mãe sai no sábado?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ]
+}

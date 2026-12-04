@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-schedule"
+version = "0.1.0a1"
+description = "Schedules by voice: the school week, work shifts, training - what does Emil have tomorrow, when does he start, when is he done"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "schedule", "timetable", "school", "shifts", "family", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Home Automation",
+]
+# the calendars themselves: ovos-PHAL-plugin-calendar, here or lent by the house
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-date-parser",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-bus-client"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-schedule"
+Issues = "https://github.com/emkay-voice/ovos-skill-schedule/issues"
+Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-schedule.emkay-voice" = "ovos_skill_schedule:ScheduleSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_schedule"]
+
+[tool.setuptools.package-data]
+ovos_skill_schedule = ["locale/**/*"]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib"
+testpaths = ["tests"]

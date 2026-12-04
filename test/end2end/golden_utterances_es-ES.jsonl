@@ -1,0 +1,3 @@
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "qué tiene emil mañana", "lang": "es-ES", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a qué hora empieza emil el lunes", "lang": "es-ES", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "cuándo termina emil hoy", "lang": "es-ES", "intent_label": "end_time.intent"}

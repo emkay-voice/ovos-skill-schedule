@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Horaris",
+  "description": "Horaris amb la veu: la setmana de l'escola, els torns, l'entrenament. Què té l'Emil demà, quan comença, quan acaba.",
+  "examples": [
+    "Què té l'Emil demà?",
+    "A quina hora comença l'Emil dilluns?",
+    "Quan acaba la mare dissabte?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ]
+}
