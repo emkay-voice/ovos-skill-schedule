@@ -1,4 +1,4 @@
-# Schedules
+# <img src='icon.png' card_color='#8D6E63' width='50' height='50' style='vertical-align:bottom'/> Schedules
 
 Schedules by voice, for OpenVoiceOS: the school week, work shifts, training –
 anything that repeats in a cycle of whole weeks (one week, week A/B, a
