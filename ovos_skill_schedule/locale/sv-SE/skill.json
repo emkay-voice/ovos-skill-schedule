@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Scheman",
+  "description": "Scheman med rösten: skolveckan, arbetspass, träning. Vad har Emil i morgon, när börjar han, när slutar han.",
+  "examples": [
+    "Vad har Emil i morgon?",
+    "När börjar Emil på måndag?",
+    "När slutar mamma på lördag?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-schedule/main/icon.png"
+}
