@@ -36,7 +36,7 @@ def test_the_person_as_said():
 
 def test_every_language_has_the_same_files():
     first = sorted(f.name for f in (PACKAGE / "locale" / LANGS[0]).iterdir())
-    assert len(LANGS) == 12
+    assert len(LANGS) == 14  # the 12 OVOS languages, plus Swedish and Norwegian Bokmål
     for lang in LANGS[1:]:
         assert sorted(f.name for f in (PACKAGE / "locale" / lang).iterdir()) == first, lang
 

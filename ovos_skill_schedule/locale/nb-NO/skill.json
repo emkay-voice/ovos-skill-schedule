@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-schedule.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-schedule",
+  "package_name": "ovos-skill-schedule",
+  "pip_spec": "ovos-skill-schedule",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Timeplaner",
+  "description": "Timeplaner med stemmen: skoleuka, vakter, trening. Hva har Emil i morgen, når begynner han, når har han fri.",
+  "examples": [
+    "Hva har Emil i morgen?",
+    "Når begynner Emil på mandag?",
+    "Når har mamma fri på lørdag?"
+  ],
+  "tags": [
+    "schedule",
+    "calendar",
+    "school",
+    "family",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-schedule/main/icon.png"
+}
