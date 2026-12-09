@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-schedule"
-version = "0.1.1"
+version = "0.1.2"
 description = "Schedules by voice: the school week, work shifts, training - what does Emil have tomorrow, when does he start, when is he done"
 readme = "README.md"
 license = {text = "Apache-2.0"}
