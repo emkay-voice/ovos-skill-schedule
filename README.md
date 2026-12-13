@@ -28,6 +28,10 @@ Italian, Portuguese (Portugal and Brazil), Catalan, Galician and Basque.
 Made for [Emkay](https://github.com/emkay-voice/emkay), meant for any
 OpenVoiceOS.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-schedule/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained
