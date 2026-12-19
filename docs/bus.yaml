@@ -1,0 +1,13 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.calendar.calendars.get:
+    when: asks which schedules there are
+  ovos.calendar.events.get:
+    when: asks a schedule's lessons for a day, to say them
+listens:
+  ovos.calendar.calendars.get.response:
+    does: the answer to ovos.calendar.calendars.get, which it asked
+  ovos.calendar.events.get.response:
+    does: the answer to ovos.calendar.events.get, which it asked
