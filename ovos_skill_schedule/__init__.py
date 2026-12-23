@@ -123,7 +123,8 @@ class ScheduleSkill(OVOSSkill):
         self.speak_dialog("day_schedule", {"person": person, "day": self._day(d, message),
                                            "events": self._join(parts)})
 
-    @intent_handler("start_time.intent")
+    # {person} also fits a countdown and the rain: those words make it another skill's
+    @intent_handler("start_time.intent", voc_blacklist=["alarms", "sky"])
     def handle_starts(self, message: Message):
         found = self._schedule_day(message)
         if found is None:
@@ -135,7 +136,7 @@ class ScheduleSkill(OVOSSkill):
         self.speak_dialog("starts_at", {"person": person, "day": self._day(d, message),
                                      "time": self._time(timed[0]["start"], message), "title": timed[0]["title"]})
 
-    @intent_handler("end_time.intent")
+    @intent_handler("end_time.intent", voc_blacklist=["alarms", "sky"])
     def handle_done(self, message: Message):
         found = self._schedule_day(message)
         if found is None:
