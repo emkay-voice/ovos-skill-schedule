@@ -5,7 +5,10 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1] / "ovos_skill_schedule/locale"
-LANGS = sorted(p.name for p in ROOT.iterdir() if (p / "sky.voc").is_file())
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 #: the intent -> the word lists that rule it out, as its handler's voc_blacklist says
 RULED_OUT = {'start_time': ['alarms', 'sky'], 'end_time': ['alarms', 'sky']}
 #: what Emkay's routing test found here and shouldn't
