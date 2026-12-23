@@ -20,7 +20,10 @@ import ovos_skill_schedule as pkg  # noqa: E402
 from ovos_skill_schedule import find_person  # noqa: E402
 
 SKILL_ID = "ovos-skill-schedule.emkay-voice"
-LANGS = sorted(p.name for p in (PACKAGE / "locale").iterdir() if p.is_dir())
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 CPH = ZoneInfo("Europe/Copenhagen")
 NOW = datetime(2026, 12, 4, 19, 0, tzinfo=CPH)
 
@@ -36,7 +39,6 @@ def test_the_person_as_said():
 
 def test_every_language_has_the_same_files():
     first = sorted(f.name for f in (PACKAGE / "locale" / LANGS[0]).iterdir())
-    assert len(LANGS) == 14  # the 12 OVOS languages, plus Swedish and Norwegian Bokmål
     for lang in LANGS[1:]:
         assert sorted(f.name for f in (PACKAGE / "locale" / lang).iterdir()) == first, lang
 
