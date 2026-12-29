@@ -1,6 +1,5 @@
 når begynner {person} i dag
 når begynner {person} i morgen
-når begynner {person} på mandag
 hva tid begynner {person}
 når skal {person} være på skolen
 når skal {person} på jobb
@@ -9,3 +8,5 @@ hva tid starter {person}
 når har {person} første time
 når skal {person} dra i morgen
 når begynner {person} på jobb
+når begynner {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)
+når starter {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)

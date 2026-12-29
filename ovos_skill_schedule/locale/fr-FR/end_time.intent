@@ -9,3 +9,5 @@ quand {person} finit le travail
 quand {person} sort de l'école
 quand faut-il aller chercher {person}
 à quelle heure {person} termine demain
+à quelle heure {person} finit (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|lundi prochain|mardi prochain|mercredi prochain|jeudi prochain|vendredi prochain|samedi prochain|dimanche prochain)
+quand est-ce que {person} finit (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|lundi prochain|mardi prochain|mercredi prochain|jeudi prochain|vendredi prochain|samedi prochain|dimanche prochain)

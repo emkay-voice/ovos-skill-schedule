@@ -1,12 +1,11 @@
 o que tem {person} hoje
 o que tem {person} amanhã
-o que tem {person} na sexta
 o que está hoje no horário de {person}
 o que está amanhã no horário de {person}
 qual é o horário de {person}
 o que faz {person} amanhã
 lê o horário de {person}
-o que tem {person} na segunda
 {person} trabalha amanhã
-{person} trabalha no sábado
 o que {person} tem de fazer amanhã
+o que tem {person} (na segunda|na terça|na quarta|na quinta|na sexta|no sábado|no domingo|na próxima segunda|na próxima terça|na próxima quarta|na próxima quinta|na próxima sexta|no próximo sábado|no próximo domingo)
+{person} trabalha (na segunda|na terça|na quarta|na quinta|na sexta|no sábado|no domingo|na próxima segunda|na próxima terça|na próxima quarta|na próxima quinta|na próxima sexta|no próximo sábado|no próximo domingo)

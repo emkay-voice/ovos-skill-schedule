@@ -1,6 +1,5 @@
 a que horas começa {person} hoje
 a que horas começa {person} amanhã
-a que horas começa {person} na segunda
 quando começa {person}
 quando tem {person} de estar na escola
 quando tem {person} de ir trabalhar
@@ -9,3 +8,5 @@ a que horas entra {person}
 quando tem {person} a primeira aula
 quando tem {person} de sair amanhã
 quando entra {person}
+a que horas começa {person} (na segunda|na terça|na quarta|na quinta|na sexta|no sábado|no domingo|na próxima segunda|na próxima terça|na próxima quarta|na próxima quinta|na próxima sexta|no próximo sábado|no próximo domingo)
+quando entra {person} (na segunda|na terça|na quarta|na quinta|na sexta|no sábado|no domingo|na próxima segunda|na próxima terça|na próxima quarta|na próxima quinta|na próxima sexta|no próximo sábado|no próximo domingo)

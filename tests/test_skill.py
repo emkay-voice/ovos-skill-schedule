@@ -98,3 +98,22 @@ def test_when_the_day_starts_and_ends(talk):
 
 def test_someone_without_a_schedule(talk):
     assert talk("handle_day", "what does karl have tomorrow", "karl")[0] == ["no_schedule"]
+
+
+# ---- the weekdays --------------------------------------------------------------------------
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_golden_sentence_is_understood(lang):
+    """All of the skill's intents trained together. Only a few weekdays were in the sentences once, and the rest
+    weren't understood."""
+    padatious = pytest.importorskip("ovos_padatious")
+    box = padatious.IntentContainer(None)
+    for f in (PACKAGE / "locale" / lang).glob("*.intent"):
+        words = f.with_suffix(".blacklist")
+        box.add_intent(f.name, f.read_text().splitlines(),
+                       blacklisted_words=words.read_text().splitlines() if words.exists() else [])
+    box.train()
+    for line in (ROOT / "test" / "end2end" / f"golden_utterances_{lang}.jsonl").read_text().splitlines():
+        want = json.loads(line)
+        got = box.calc_intent(want["utterance"])
+        assert (got.name, got.conf > 0.9) == (want["intent_label"], True), (want["utterance"], got)

@@ -9,3 +9,5 @@ cando sae {person} do traballo
 cando sae {person} do colexio
 cando hai que ir buscar a {person}
 cando remata {person} mañá
+a que hora sae {person} (o luns|o martes|o mércores|o xoves|o venres|o sábado|o domingo|o próximo luns|o próximo martes|o próximo mércores|o próximo xoves|o próximo venres|o próximo sábado|o próximo domingo)
+cando remata {person} (o luns|o martes|o mércores|o xoves|o venres|o sábado|o domingo|o próximo luns|o próximo martes|o próximo mércores|o próximo xoves|o próximo venres|o próximo sábado|o próximo domingo)

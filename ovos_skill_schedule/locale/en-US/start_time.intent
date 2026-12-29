@@ -1,6 +1,5 @@
 when does {person} start today
 when does {person} start tomorrow
-when does {person} start on monday
 what time does {person} start
 when does {person} have to be at school
 when does {person} go to work
@@ -9,3 +8,5 @@ what time does {person} begin
 when is {person}'s first lesson
 when does {person} have to leave tomorrow
 when does {person} start work
+when does {person} start (on monday|on tuesday|on wednesday|on thursday|on friday|on saturday|on sunday|next monday|next tuesday|next wednesday|next thursday|next friday|next saturday|next sunday)
+what time does {person} start (on monday|on tuesday|on wednesday|on thursday|on friday|on saturday|on sunday|next monday|next tuesday|next wednesday|next thursday|next friday|next saturday|next sunday)

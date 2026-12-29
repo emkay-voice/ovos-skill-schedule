@@ -9,3 +9,5 @@ wann hat {person} feierabend
 wann hat {person} schulschluss
 wann muss {person} abgeholt werden
 wann ist {person} morgen fertig
+wann hat {person} (am montag|am dienstag|am mittwoch|am donnerstag|am freitag|am samstag|am sonntag|nächsten montag|nächsten dienstag|nächsten mittwoch|nächsten donnerstag|nächsten freitag|nächsten samstag|nächsten sonntag) aus
+wann ist {person} (am montag|am dienstag|am mittwoch|am donnerstag|am freitag|am samstag|am sonntag|nächsten montag|nächsten dienstag|nächsten mittwoch|nächsten donnerstag|nächsten freitag|nächsten samstag|nächsten sonntag) fertig

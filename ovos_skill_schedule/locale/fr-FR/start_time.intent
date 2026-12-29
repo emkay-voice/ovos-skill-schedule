@@ -1,6 +1,5 @@
 à quelle heure {person} commence aujourd'hui
 à quelle heure {person} commence demain
-à quelle heure {person} commence lundi
 quand est-ce que {person} commence
 quand {person} doit être à l'école
 quand {person} doit aller au travail
@@ -9,3 +8,5 @@ quand est-ce que {person} commence demain
 quand {person} a son premier cours
 quand {person} doit partir demain
 quand commence {person}
+à quelle heure {person} commence (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|lundi prochain|mardi prochain|mercredi prochain|jeudi prochain|vendredi prochain|samedi prochain|dimanche prochain)
+quand est-ce que {person} commence (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|lundi prochain|mardi prochain|mercredi prochain|jeudi prochain|vendredi prochain|samedi prochain|dimanche prochain)

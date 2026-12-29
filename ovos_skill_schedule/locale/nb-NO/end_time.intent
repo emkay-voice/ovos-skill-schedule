@@ -1,6 +1,5 @@
 når har {person} fri i dag
 når har {person} fri i morgen
-når har {person} fri på fredag
 når er {person} ferdig
 når er {person} ferdig i dag
 hva tid har {person} fri
@@ -9,3 +8,5 @@ når får {person} fri fra jobben
 når slutter {person} på skolen
 når skal {person} hentes
 når er {person} ferdig i morgen
+når har {person} fri (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)
+når er {person} ferdig (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)

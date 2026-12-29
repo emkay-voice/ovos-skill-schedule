@@ -1,12 +1,11 @@
 was hat {person} heute
 was hat {person} morgen
-was hat {person} am freitag
 was steht heute auf {person} plan
 was steht morgen auf {person} plan
 wie ist {person} stundenplan
 was macht {person} morgen
 lies {person} plan vor
-was hat {person} am montag
 arbeitet {person} morgen
-arbeitet {person} am samstag
 was hat {person} morgen vor
+was hat {person} (am montag|am dienstag|am mittwoch|am donnerstag|am freitag|am samstag|am sonntag|nächsten montag|nächsten dienstag|nächsten mittwoch|nächsten donnerstag|nächsten freitag|nächsten samstag|nächsten sonntag)
+arbeitet {person} (am montag|am dienstag|am mittwoch|am donnerstag|am freitag|am samstag|am sonntag|nächsten montag|nächsten dienstag|nächsten mittwoch|nächsten donnerstag|nächsten freitag|nächsten samstag|nächsten sonntag)

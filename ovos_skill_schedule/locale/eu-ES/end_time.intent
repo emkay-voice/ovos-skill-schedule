@@ -1,6 +1,5 @@
 zer ordutan amaitzen du {person} gaur
 zer ordutan amaitzen du {person} bihar
-noiz irteten da {person} ostiralean
 noiz amaitzen du {person}
 noiz amaitzen du {person} gaur
 zer ordutan irteten da {person}
@@ -9,3 +8,5 @@ noiz irteten da {person} lanetik
 noiz irteten da {person} eskolatik
 noiz jaso behar da {person}
 noiz amaitzen du {person} bihar
+zer ordutan amaitzen du {person} (astelehenean|asteartean|asteazkenean|ostegunean|ostiralean|larunbatean|igandean|datorren astelehenean|datorren asteartean|datorren asteazkenean|datorren ostegunean|datorren ostiralean|datorren larunbatean|datorren igandean)
+noiz irteten da {person} (astelehenean|asteartean|asteazkenean|ostegunean|ostiralean|larunbatean|igandean|datorren astelehenean|datorren asteartean|datorren asteazkenean|datorren ostegunean|datorren ostiralean|datorren larunbatean|datorren igandean)
