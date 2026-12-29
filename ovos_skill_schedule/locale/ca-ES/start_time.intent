@@ -1,6 +1,5 @@
 a quina hora comença {person} avui
 a quina hora comença {person} demà
-a quina hora comença {person} dilluns
 quan comença {person}
 quan ha de ser {person} a l'escola
 quan ha d'anar {person} a treballar
@@ -9,3 +8,5 @@ a quina hora entra {person}
 quan té {person} la primera classe
 quan ha de marxar {person} demà
 quan entra {person}
+a quina hora comença {person} (dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|dilluns que ve|dimarts que ve|dimecres que ve|dijous que ve|divendres que ve|dissabte que ve|diumenge que ve)
+quan entra {person} (dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|dilluns que ve|dimarts que ve|dimecres que ve|dijous que ve|divendres que ve|dissabte que ve|diumenge que ve)

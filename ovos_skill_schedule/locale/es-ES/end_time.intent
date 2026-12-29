@@ -9,3 +9,5 @@ cuándo sale {person} del trabajo
 cuándo sale {person} del colegio
 cuándo hay que recoger a {person}
 cuándo termina {person} mañana
+a qué hora sale {person} (el lunes|el martes|el miércoles|el jueves|el viernes|el sábado|el domingo|el próximo lunes|el próximo martes|el próximo miércoles|el próximo jueves|el próximo viernes|el próximo sábado|el próximo domingo)
+cuándo termina {person} (el lunes|el martes|el miércoles|el jueves|el viernes|el sábado|el domingo|el próximo lunes|el próximo martes|el próximo miércoles|el próximo jueves|el próximo viernes|el próximo sábado|el próximo domingo)

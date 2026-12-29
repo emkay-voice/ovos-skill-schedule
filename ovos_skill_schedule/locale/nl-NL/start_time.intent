@@ -1,6 +1,5 @@
 hoe laat begint {person} vandaag
 hoe laat begint {person} morgen
-hoe laat begint {person} maandag
 wanneer begint {person}
 wanneer moet {person} op school zijn
 wanneer moet {person} naar het werk
@@ -9,3 +8,5 @@ hoe laat moet {person} beginnen
 wanneer heeft {person} het eerste uur
 wanneer moet {person} morgen weg
 wanneer moet {person} beginnen
+hoe laat begint {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)
+wanneer begint {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)

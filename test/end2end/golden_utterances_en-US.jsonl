@@ -1,3 +1,9 @@
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "what does emil have tomorrow", "lang": "en-US", "intent_label": "schedule_day.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "when does emil start on monday", "lang": "en-US", "intent_label": "start_time.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "when is emil done today", "lang": "en-US", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "what does emil have on tuesday", "lang": "en-US", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "what does emil have next monday", "lang": "en-US", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "is emil working on tuesday", "lang": "en-US", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "when does emil start on wednesday", "lang": "en-US", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "when is emil done on monday", "lang": "en-US", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "when does emil finish on thursday", "lang": "en-US", "intent_label": "end_time.intent"}

@@ -1,6 +1,5 @@
 när slutar {person} i dag
 när slutar {person} i morgon
-när slutar {person} på fredag
 när är {person} klar
 när är {person} klar i dag
 vilken tid slutar {person}
@@ -9,3 +8,5 @@ när slutar {person} jobba
 när slutar {person} skolan
 när ska {person} hämtas
 när är {person} klar i morgon
+när slutar {person} (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)
+när är {person} klar (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)

@@ -1,12 +1,11 @@
 què té {person} avui
 què té {person} demà
-què té {person} divendres
 què hi ha avui a l'horari de {person}
 què hi ha demà a l'horari de {person}
 quin és l'horari de {person}
 què fa {person} demà
 llegeix l'horari de {person}
-què té {person} dilluns
 treballa {person} demà
-treballa {person} dissabte
 què ha de fer {person} demà
+què té {person} (dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|dilluns que ve|dimarts que ve|dimecres que ve|dijous que ve|divendres que ve|dissabte que ve|diumenge que ve)
+treballa {person} (dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|dilluns que ve|dimarts que ve|dimecres que ve|dijous que ve|divendres que ve|dissabte que ve|diumenge que ve)

@@ -1,6 +1,5 @@
 hvornår møder {person} i dag
 hvornår møder {person} i morgen
-hvornår møder {person} på mandag
 hvad tid starter {person}
 hvornår skal {person} være i skole
 hvornår skal {person} på arbejde
@@ -9,3 +8,5 @@ hvad tid begynder {person}
 hvornår har {person} første time
 hvornår skal {person} af sted i morgen
 hvornår starter {person}
+hvornår møder {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|næste mandag|næste tirsdag|næste onsdag|næste torsdag|næste fredag|næste lørdag|næste søndag)
+hvornår begynder {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|næste mandag|næste tirsdag|næste onsdag|næste torsdag|næste fredag|næste lørdag|næste søndag)

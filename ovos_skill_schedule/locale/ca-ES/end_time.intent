@@ -9,3 +9,5 @@ quan surt {person} de la feina
 quan surt {person} de l'escola
 quan cal anar a buscar {person}
 quan acaba {person} demà
+a quina hora surt {person} (dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|dilluns que ve|dimarts que ve|dimecres que ve|dijous que ve|divendres que ve|dissabte que ve|diumenge que ve)
+quan acaba {person} (dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|dilluns que ve|dimarts que ve|dimecres que ve|dijous que ve|divendres que ve|dissabte que ve|diumenge que ve)

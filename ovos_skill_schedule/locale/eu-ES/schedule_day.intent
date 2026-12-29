@@ -1,12 +1,11 @@
 zer dauka {person} gaur
 zer dauka {person} bihar
-zer dauka {person} ostiralean
 zer dago gaur {person} ordutegian
 zer dago bihar {person} ordutegian
 zein da {person} ordutegia
 zer egingo du {person} bihar
 irakurri {person} ordutegia
-zer dauka {person} astelehenean
 {person} lanean dago bihar
-{person} lanean dago larunbatean
 zer egin behar du {person} bihar
+zer dauka {person} (astelehenean|asteartean|asteazkenean|ostegunean|ostiralean|larunbatean|igandean|datorren astelehenean|datorren asteartean|datorren asteazkenean|datorren ostegunean|datorren ostiralean|datorren larunbatean|datorren igandean)
+{person} lanean dago (astelehenean|asteartean|asteazkenean|ostegunean|ostiralean|larunbatean|igandean|datorren astelehenean|datorren asteartean|datorren asteazkenean|datorren ostegunean|datorren ostiralean|datorren larunbatean|datorren igandean)

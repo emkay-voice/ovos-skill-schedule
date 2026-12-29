@@ -1,3 +1,9 @@
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "hva har emil i morgen", "lang": "nb-NO", "intent_label": "schedule_day.intent", "machine_generated": true, "needs_manual": true}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "når begynner emil på mandag", "lang": "nb-NO", "intent_label": "start_time.intent", "machine_generated": true, "needs_manual": true}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "når har emil fri i dag", "lang": "nb-NO", "intent_label": "end_time.intent", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "hva har emil på tirsdag", "lang": "nb-NO", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "hva har emil neste mandag", "lang": "nb-NO", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "jobber emil på tirsdag", "lang": "nb-NO", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "når begynner emil på onsdag", "lang": "nb-NO", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "når har emil fri på mandag", "lang": "nb-NO", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "når er emil ferdig på torsdag", "lang": "nb-NO", "intent_label": "end_time.intent"}

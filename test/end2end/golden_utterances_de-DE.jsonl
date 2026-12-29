@@ -1,3 +1,9 @@
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "was hat emil morgen", "lang": "de-DE", "intent_label": "schedule_day.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wann fängt emil am montag an", "lang": "de-DE", "intent_label": "start_time.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wann hat emil heute aus", "lang": "de-DE", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "was hat emil am dienstag", "lang": "de-DE", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "was hat emil nächsten montag", "lang": "de-DE", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "arbeitet emil am dienstag", "lang": "de-DE", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wann fängt emil am mittwoch an", "lang": "de-DE", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wann hat emil am montag aus", "lang": "de-DE", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "wann ist emil am donnerstag fertig", "lang": "de-DE", "intent_label": "end_time.intent"}

@@ -1,3 +1,9 @@
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "cosa ha emil domani", "lang": "it-IT", "intent_label": "schedule_day.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a che ora comincia emil lunedì", "lang": "it-IT", "intent_label": "start_time.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "quando finisce emil oggi", "lang": "it-IT", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "cosa ha emil martedì", "lang": "it-IT", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "cosa ha emil lunedì prossimo", "lang": "it-IT", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "emil lavora martedì", "lang": "it-IT", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a che ora comincia emil mercoledì", "lang": "it-IT", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a che ora finisce emil lunedì", "lang": "it-IT", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "quando esce emil giovedì", "lang": "it-IT", "intent_label": "end_time.intent"}

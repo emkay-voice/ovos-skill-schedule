@@ -1,3 +1,9 @@
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "que ten emil mañá", "lang": "gl-ES", "intent_label": "schedule_day.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a que hora comeza emil o luns", "lang": "gl-ES", "intent_label": "start_time.intent"}
 {"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "cando remata emil hoxe", "lang": "gl-ES", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "que ten emil o martes", "lang": "gl-ES", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "que ten emil o próximo luns", "lang": "gl-ES", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "traballa emil o martes", "lang": "gl-ES", "intent_label": "schedule_day.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a que hora comeza emil o mércores", "lang": "gl-ES", "intent_label": "start_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "a que hora sae emil o luns", "lang": "gl-ES", "intent_label": "end_time.intent"}
+{"skill_id": "ovos-skill-schedule.emkay-voice", "utterance": "cando remata emil o xoves", "lang": "gl-ES", "intent_label": "end_time.intent"}

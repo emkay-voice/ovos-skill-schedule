@@ -1,6 +1,5 @@
 a che ora comincia {person} oggi
 a che ora comincia {person} domani
-a che ora comincia {person} lunedì
 quando comincia {person}
 quando deve essere a scuola {person}
 quando deve andare al lavoro {person}
@@ -9,3 +8,5 @@ a che ora entra {person}
 quando ha {person} la prima ora
 quando deve uscire di casa {person} domani
 quando inizia {person}
+a che ora comincia {person} (lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|lunedì prossimo|martedì prossimo|mercoledì prossimo|giovedì prossimo|venerdì prossimo|sabato prossimo|domenica prossima)
+quando inizia {person} (lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|lunedì prossimo|martedì prossimo|mercoledì prossimo|giovedì prossimo|venerdì prossimo|sabato prossimo|domenica prossima)

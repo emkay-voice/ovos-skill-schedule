@@ -1,6 +1,5 @@
 wann fängt {person} heute an
 wann fängt {person} morgen an
-wann fängt {person} am montag an
 um wie viel uhr fängt {person} an
 wann muss {person} in der schule sein
 wann muss {person} zur arbeit
@@ -9,3 +8,5 @@ um wie viel uhr beginnt {person}
 wann hat {person} die erste stunde
 wann muss {person} morgen los
 wann fängt {person} an
+wann fängt {person} (am montag|am dienstag|am mittwoch|am donnerstag|am freitag|am samstag|am sonntag|nächsten montag|nächsten dienstag|nächsten mittwoch|nächsten donnerstag|nächsten freitag|nächsten samstag|nächsten sonntag) an
+wann beginnt {person} (am montag|am dienstag|am mittwoch|am donnerstag|am freitag|am samstag|am sonntag|nächsten montag|nächsten dienstag|nächsten mittwoch|nächsten donnerstag|nächsten freitag|nächsten samstag|nächsten sonntag)

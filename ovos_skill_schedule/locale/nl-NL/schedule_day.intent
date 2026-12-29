@@ -8,5 +8,6 @@ wat doet {person} morgen
 lees het rooster van {person} voor
 wat heeft {person} op maandag
 werkt {person} morgen
-werkt {person} zaterdag
 wat gaat {person} morgen doen
+wat heeft {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)
+werkt {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)

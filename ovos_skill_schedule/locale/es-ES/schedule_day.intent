@@ -1,12 +1,11 @@
 qué tiene {person} hoy
 qué tiene {person} mañana
-qué tiene {person} el viernes
 qué hay hoy en el horario de {person}
 qué hay mañana en el horario de {person}
 cuál es el horario de {person}
 qué hace {person} mañana
 lee el horario de {person}
-qué tiene {person} el lunes
 trabaja {person} mañana
-trabaja {person} el sábado
 qué tiene que hacer {person} mañana
+qué tiene {person} (el lunes|el martes|el miércoles|el jueves|el viernes|el sábado|el domingo|el próximo lunes|el próximo martes|el próximo miércoles|el próximo jueves|el próximo viernes|el próximo sábado|el próximo domingo)
+trabaja {person} (el lunes|el martes|el miércoles|el jueves|el viernes|el sábado|el domingo|el próximo lunes|el próximo martes|el próximo miércoles|el próximo jueves|el próximo viernes|el próximo sábado|el próximo domingo)
